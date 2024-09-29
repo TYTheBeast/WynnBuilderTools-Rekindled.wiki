@@ -1,3 +1,5 @@
+# config.toml and its purpose
+
 ### All of the settings for the builder binary are configured in the config.toml file in the config folder!
 
 Below is an example of the most basic config.toml you can have for a level 106 player.
